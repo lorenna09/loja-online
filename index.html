@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Tech</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Loja Tech</h1>
+    </header>
+
+    <main class="produtos">
+
+        <div class="card">
+            <img src="https://shop.switch.com.my/cdn/shop/files/IMG-19242463_m_jpeg_1.jpg?v=1772476259&width=823"
+                 alt="Celular">
+
+            <h2>Smartphone</h2>
+
+            <p>R$ 1.999,00</p>
+
+            <button onclick="comprar('Smartphone')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s11-case-unselect-gallery-1-202509_GEO_BR_FMT_WHH?wid=752&hei=720&fmt=p-jpg&qlt=80&.v=WldDSmZlQ1ladGVha0lMWUJJK2M4ZHlVRllKam5abHNZRGludXlMbytKNjQ1MVVjRGl4Ti9qUEZOZGIzelhyUndNcFdFNWZtdVQ0djE1UTRwRU5lcXlaSE1Qa0haZTFvMWVJTkxjaWwxSnlpeUlldENlcWUwU1RFbkFmYitxUFRIb2VDTkJjTVo4bS9tNXFPb0d3Ymln"
+                 alt="Relógio">
+
+            <h2>Smartwatch</h2>
+
+            <p>R$ 599,00</p>
+
+            <button onclick="comprar('Smartwatch')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://horizonplay.fbitsstatic.net/img/p/fone-de-ouvido-apple-airpods-max-usb-c-roxo-152230/338833.jpg?w=670&h=670&v=202501191316"
+                 alt="Fone">
+
+            <h2>Fone Bluetooth</h2>
+
+            <p>R$ 299,00</p>
+
+            <button onclick="comprar('Fone Bluetooth')">
+                Comprar
+            </button>
+        </div>
+
+    </main>
+
+    <script>
+        function comprar(produto) {
+            alert("Você comprou: " + produto);
+        }
+    </script>
+
+</body>
+</html>
